@@ -1,2 +1,2 @@
 # token.py
-TOKEN = "3OmRRlCYc0a5Q9ZtLrLgpnDATZS0ZYqv9q2WBqUi0VXaxBA49XpSUPoru0ExGukdbvKqb7wSmUSzcQCM"  # Замените на реальный токен
+TOKEN = "ymaC6Cn2befYl4O8rrNoVKJG9nNualdOi2zzSNEz4txaH4hXz4GB57FPdGFdUFf9AnxtYA7RXvtZsXTR" 
